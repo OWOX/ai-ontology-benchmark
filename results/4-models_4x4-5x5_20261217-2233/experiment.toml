@@ -1,0 +1,36 @@
+release = "3.1.1"
+puzzles = ["4x4", "5x5"]
+attempts = 2
+retry_cap = 2
+max_output_tokens = 32000
+reasoning_effort = "medium"
+inputs_per_depth = 8
+
+[[models]]
+name = "claude-opus-5-5"
+provider = "anthropic"
+api_model_id = "claude-opus-5-5"
+kind = "system-2"
+
+[[models]]
+name = "claude-sonnet-5-5"
+provider = "anthropic"
+api_model_id = "claude-sonnet-5-5"
+kind = "system-2"
+
+[[models]]
+name = "gpt-6-astra"
+provider = "openai"
+api_model_id = "gpt-6-astra"
+kind = "system-2"
+
+[[models]]
+name = "gpt-6.1-sol"
+provider = "openai"
+api_model_id = "gpt-6.1-sol"
+kind = "system-2"
+
+[budget]
+per_request_usd = 2.0
+per_model_usd = 25.0
+per_experiment_usd = 100.0
